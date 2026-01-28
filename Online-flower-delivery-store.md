@@ -10,10 +10,19 @@ Advantages of choosing our store
 Why us? First, guaranteed freshness: flowers are cut no earlier than 24 hours before shipment, which prolongs their life to 10-14 days. Secondly, there is a wide range: from budget options to premium bouquets with rare varieties, including seasonal compositions. The third advantage is personalization: add chocolate, toys, or even a poem. We offer promotions, discounts for regular customers and a loyalty program with bonuses. Eco-friendly: we cooperate with sustainable agriculture, minimizing waste. Finally, security: all payments are secured, and the feedback from thousands of satisfied customers confirms our reputation. With us, flowers are not an expense, but an investment in emotions.
 
 
+ 
+
+
+
+
+
 
  
 
 
+
+
+ 
 
 
 
